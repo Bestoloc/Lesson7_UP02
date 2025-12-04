@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <!-- Отключаем ВСЕ логи Hibernate -->
+    <logger name="org.hibernate" level="OFF" additivity="false"/>
+    <logger name="org.hibernate.validator" level="OFF" additivity="false"/>
+
+    <!-- Отключаем логи других библиотек -->
+    <logger name="org.postgresql" level="WARN"/>
+    <logger name="com.zaxxer.hikari" level="WARN"/>
+
+    <!-- Логи нашего приложения -->
+    <logger name="ru.trade" level="DEBUG"/>
+    <logger name="ru.demo" level="DEBUG"/>
+
+    <root level="WARN">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+</configuration>

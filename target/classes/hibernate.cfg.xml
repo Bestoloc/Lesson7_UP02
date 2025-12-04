@@ -1,0 +1,36 @@
+<?xml version = "1.0" encoding = "utf-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+
+        <property name="hibernate.connection.url">jdbc:postgresql://192.168.2.202:5432/demo45</property>
+        <property name="hibernate.connection.username">user45</property>
+        <property name="hibernate.connection.password">XZSZNZ</property>
+
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name="hibernate.current_session_context_class">thread</property>
+        <property name="hibernate.show_sql">false</property>
+        <property name="hibernate.format_sql">false</property>
+        <property name="hibernate.use_sql_comments">false</property>
+        <property name="hibernate.generate_statistics">false</property>
+        <property name="hibernate.jdbc.batch_size">20</property>
+        <property name="hibernate.cache.use_second_level_cache">false</property>
+        <property name="hibernate.cache.use_query_cache">false</property>
+
+        <mapping class="ru.demo.tradeapp.model.Category"/>
+        <mapping class="ru.demo.tradeapp.model.Manufacturer"/>
+        <mapping class="ru.demo.tradeapp.model.OrderProduct"/>
+        <mapping class="ru.demo.tradeapp.model.Order"/>
+        <mapping class="ru.demo.tradeapp.model.PickupPoint"/>
+        <mapping class="ru.demo.tradeapp.model.Product"/>
+        <mapping class="ru.demo.tradeapp.model.Role"/>
+        <mapping class="ru.demo.tradeapp.model.Status"/>
+        <mapping class="ru.demo.tradeapp.model.Supplier"/>
+        <mapping class="ru.demo.tradeapp.model.Unittype"/>
+        <mapping class="ru.demo.tradeapp.model.User"/>
+    </session-factory>
+</hibernate-configuration>
+
+
